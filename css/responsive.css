@@ -1,0 +1,134 @@
+
+/* ==========================================
+   TABLETS (Max-width: 1024px)
+   ========================================== */
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 15px 30px;
+    }
+
+    .highlights, .achievement-container {
+        max-width: 90%;
+        gap: 15px;
+    }
+
+    .glass-card {
+        min-width: 45%; /* Two cards per row on tablets */
+    }
+}
+
+/* ==========================================
+   MOBILE PHONES (Max-width: 768px)
+   ========================================== */
+@media (max-width: 768px) {
+    
+    /* 1. Navbar - Allow horizontal scroll for links */
+    .nav-links {
+        gap: 15px;
+        overflow-x: auto;
+        padding: 10px 0;
+        width: 100%;
+        justify-content: flex-start;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .nav-links::-webkit-scrollbar {
+        display: none; /* Hide scrollbar for a cleaner look */
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
+
+    /* 2. Hero Section Adjustments */
+    .hero {
+        padding: 120px 20px 40px;
+        min-height: auto; /* Allow content to dictate height */
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .btn {
+        width: 100%;
+        min-width: 100%;
+    }
+
+    /* 3. Grids (Highlights, Programs, Coaches) */
+    .highlights, .programs-container, .coaches-grid {
+        flex-direction: column;
+        align-items: center;
+        grid-template-columns: 1fr; /* For the coaches grid */
+        padding: 20px;
+    }
+
+    .glass-card, .program-card, .coach-card {
+        max-width: 100%;
+        width: 100%;
+        min-width: 100%;
+    }
+
+    /* 4. Achievement Stats */
+    .achievement-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .stat-box h2 {
+        font-size: 2.5rem;
+    }
+
+    /* 5. Modal / Coach Profile */
+    .modal-content {
+        width: 95%;
+        margin: 5% auto;
+        padding: 15px;
+    }
+
+    .modal-body {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .modal-coach-img {
+        width: 120px;
+        height: 120px;
+        margin: 0 auto 15px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr; /* 2 stats per row on small phones */
+    }
+
+    /* 6. Footer */
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+}
+
+/* ==========================================
+   SMALL PHONES (Max-width: 480px)
+   ========================================== */
+@media (max-width: 480px) {
+    .logo span {
+        font-size: 0.9rem;
+    }
+
+    .section-header h2 {
+        font-size: 1.8rem;
+    }
+    
+    .stat-box {
+        padding: 20px;
+    }
+}

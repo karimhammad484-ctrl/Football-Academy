@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Academy | Coaches</title>
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css"> ```
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <span>ELITE <small>FOOTBALL ACADEMY</small></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="coaches.html" class="active">Coaches</a></li> <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="login.html" class="login-btn">Login</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <h1>Meet Our <span>Expert Coaches</span></h1>
+    </section>
+
+    <section class="coaches-grid">
+        <div class="coach-card glass-card">
+            <div class="coach-img coach-1"></div>
+            <h3>Coach Zidane</h3>
+            <p>Senior Technical Director</p>
+            <span class="experience">15+ Years Experience</span>
+            <button class="btn-coach" onclick="openCoach('zidane')">View Profile</button>
+        </div>
+
+        <div class="coach-card glass-card">
+            <div class="coach-img coach-2"></div>
+            <h3>Coach Ancelotti</h3>
+            <p>Youth Development Head</p>
+            <span class="experience">UEFA B Licensed</span>
+            <button class="btn-coach" onclick="openCoach('ancelotti')">View Profile</button>
+        </div>
+
+        <div class="coach-card glass-card">
+            <div class="coach-img coach-3"></div>
+            <h3>Coach Xabi Alonso</h3>
+            <p>Tactical Specialist</p>
+            <span class="experience">Ex-Professional Player</span>
+            <button class="btn-coach" onclick="openCoach('xabi')">View Profile</button>
+        </div>
+    </section>
+
+    <div id="coachModal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div id="modalImg" class="modal-coach-img"></div>
+                <div class="modal-text">
+                    <h2 id="modalName"></h2>
+                    <h4 id="modalRole"></h4>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-value" id="statWon">0</span>
+                            <span class="stat-label">Wins</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value" id="statLost">0</span>
+                            <span class="stat-label">Losses</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value" id="statTrophies">0</span>
+                            <span class="stat-label">Trophies</span>
+                        </div>
+                    </div>
+
+                    <p id="modalDesc"></p>
+                    <ul id="modalHighlights" class="highlights-list"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
